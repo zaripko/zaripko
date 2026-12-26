@@ -36,9 +36,9 @@
 <a href="https://commons.wikimedia.org/wiki/File:Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg" width="27%" alt="Путин"/></a> <a href="https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg" width="27%" alt="Зеленский"/></a> <a href="https://commons.wikimedia.org/wiki/File:Aleksandr_Dugin_2023_%283x4_cropped%29.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Aleksandr_Dugin_2023_%283x4_cropped%29.jpg" width="27%" alt="Дугин"/></a> 
 
 <a href="https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg" width="32%" alt="Биньямин Нетаньяху"/></a><br/>
-<img src="https://cdn.simpleicons.org/whatsapp/25D366" width="5%" alt="WhatsApp"/> **НЕТАНЬЯХУ ВАТЦАП** 🟢
+<img src="https://cdn.simpleicons.org/whatsapp/25D366" width="5%" alt="WhatsApp"/> 
 
-<sub>📷 Wikimedia Commons · авторы и лицензии по клику на фото</sub>
+
 
 </div>
 
@@ -106,8 +106,6 @@
 <img src="https://i.pinimg.com/736x/74/4f/f4/744ff4a5dbaf8b0333e10efa4cee9140.jpg" width="32%" alt="Пузатый сфинкс"/> <img src="https://static.boredpanda.com/blog/wp-content/uploads/2020/06/funny-hairless-sphynx-cats-2-5eeb50d216380__700.jpg" width="32%" alt="Пузатый сфинкс"/> <img src="https://64.media.tumblr.com/f2e0ec1f1721b3279c224af3b7702ca3/8f750d1838669dc5-74/s1280x1920/b0d48de8df0125896d77386b198b19724030eff9.jpg" width="32%" alt="Пузатый сфинкс"/>
 
 **😎 вы посетитель № 0000067 😎**<br/>
-<sub>сайт оптимизирован под Internet Explorer 6 и 2 литра сухариков</sub>
 
-<sub>DDLC © Team Salvato · <a href="https://github.com/LukeZGD/DDLC-LOVE-Assets">стикеры</a></sub>
 
 </div>
