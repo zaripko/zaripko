@@ -113,6 +113,8 @@
 
 <div align="center">
 
+<img src="./sphynx.svg" width="100%" alt="Три лысых пузатых сфинкса"/>
+
 **😎 вы посетитель № 0000067 😎**<br/>
 <sub>сайт оптимизирован под Internet Explorer 6 и 2 литра сухариков</sub>
 
