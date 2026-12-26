@@ -130,15 +130,6 @@
 
 <img src="https://upload.wikimedia.org/wikipedia/en/9/9c/George_Floyd.png" width="26%" alt="Джордж Флойд"/> <img src="https://upload.wikimedia.org/wikipedia/commons/6/66/Stepan_Bandera_1.jpg" width="26%" alt="Степан Бандера"/> <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Hitler_portrait_crop_%28cropped%29%282%29.jpg" width="26%" alt="Адольф Гитлер"/>
 
-<sub>Джордж Флойд · Степан Бандера · Адольф Гитлер</sub>
-
-</div>
-
----
-
-🕯️ **Памяти Кобилджона Алиева**
-
-[О трагедии в Успенской школе 16 декабря 2025 года и деле Тимофея К.](https://novayagazeta.eu/articles/2025/12/19/prislali-novogo-okhrannika-pozhilogo-cheloveka)
 
 <p align="center">
 <img src="./digit0.png" alt="0"/><img src="./digit1.png" alt="1"/><img src="./digit2.png" alt="2"/><img src="./digit3.png" alt="3"/><img src="./digit4.png" alt="4"/><img src="./digit5.png" alt="5"/><img src="./digit6.png" alt="6"/>
