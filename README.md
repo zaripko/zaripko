@@ -10,21 +10,21 @@
 
 <img src="./six.svg" width="100%" alt="6  СИИИКС СЕВЕЕЕН  7"/>
 
-<kbd>Ctrl</kbd> + <kbd>C</kbd> 🫦 <kbd>Ctrl</kbd> + <kbd>V</kbd> 🥶 <kbd>почему оно на английском</kbd>
+
 
 <img src="./snake.svg" width="100%" alt="Змейка на графике вкладов GitHub · 26.12.2026"/>
 
-<img src="./anime.svg" width="100%" alt="MONOGATARI × ПЯТЬ НЕВЕСТ"/>
+
 
 <img src="https://i0.hdslb.com/bfs/article/7e3e43aebb8768cd345ce089bcdfe97d94659bf2.jpg" width="49%" alt="Героини Monogatari"/> <img src="https://static.animecorner.me/2023/08/1691482264-66989.jpg" width="49%" alt="Пять невест"/>
 
 <a href="https://animecorner.me/puella-magi-madoka-magica-walpurgisnacht-rising-gets-new-trailer/"><img src="https://static.animecorner.me/2023/10/1698575759-90307.jpeg" width="80%" alt="Радостная Мадока"/></a>
 
-🏳️‍⚧️ 💖 🏳️‍⚧️<br/>
+
 
 <img src="https://cdn.piapro.jp/thumb_i/uu/uuuoeepupsb205a5_20240622005330_0860_0600.jpg" width="67%" alt="Хацунэ Мику и Касане Тето"/>
 
-🩵 **ХАЦУНЭ МИКУ × КАСАНЕ ТЕТО** ❤️
+
 
 <img src="./doki/s_sticker_1.png" width="99" alt="Сайори"/> <img src="./doki/n_sticker_1.png" width="99" alt="Нацуки"/> <img src="./doki/y_sticker_1.png" width="99" alt="Юри"/> <img src="./doki/m_sticker_1.png" width="99" alt="Моника"/>
 
@@ -53,7 +53,7 @@
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/AK-47_type_II_noBG.png" width="43%" alt="АК-47"/> <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/AK-47_type_II_noBG.png" width="43%" alt="АК-47"/>
 
-<img src="./face.svg" width="100%" alt="ОНО РАБОТАЕТ С ПЕРВОГО РАЗА?!"/>
+
 
 ```text
                   :--==++=---=+***+*===+***++=+==+*++=:-=---=++**######******=-.
@@ -118,7 +118,7 @@
 
 <img src="https://media.tenor.com/kglDzTqoEUAAAAAM/maxwell-cat.gif" width="31%" alt="Maxwell"/> <img src="https://media.tenor.com/P1gzXH98ZqEAAAAM/pop-cat.gif" width="31%" alt="Pop Cat"/> <img src="https://media.tenor.com/ntw19Tfi_PgAAAAM/spinning-cat-ethel-cat.gif" width="31%" alt="OIIA OIIA"/>
 
-**😎 вы посетитель № 0000067 😎**<br/>
+
 
 
 </div>
