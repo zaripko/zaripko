@@ -48,7 +48,8 @@
 
 </div>
 
-<img src="./car.png" width="68%" alt="Фото в машине"/>
+<img src="./car.png" width="68%" alt="Фото в машине"/><br/>
+<img src="./mask.png" width="34%" alt="Коллаж"/> <img src="./stage.png" width="34%" alt="Коллаж на сцене"/>
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/AK-47_type_II_noBG.png" width="43%" alt="АК-47"/> <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/AK-47_type_II_noBG.png" width="43%" alt="АК-47"/>
 
